@@ -1,0 +1,42 @@
+{
+  "accepted": true,
+  "hard_failure_count": 0,
+  "wrong_size": false,
+  "actual_canvas": [
+    112,
+    112
+  ],
+  "expected_canvas": [
+    112,
+    112
+  ],
+  "opaque_color_count": 16,
+  "palette_excess_colors": 0,
+  "alpha_violation_pixels": 0,
+  "ground_coverage": {
+    "width_ratio": 0.90625,
+    "depth_ratio": 0.90625,
+    "minimum_ratio": 0.85,
+    "target_ratio": 0.9,
+    "maximum_ratio": 0.95,
+    "error_ppm": 12500
+  },
+  "ground_center": {
+    "error_pixels": 0.5,
+    "tolerance_pixels": 2
+  },
+  "tile_overflow_pixels": 0,
+  "tile_overflow_coordinates": [],
+  "contact_ground_miss_pixels": 0,
+  "contact_ground_miss_coordinates": [],
+  "isolated_pixel_penalty": 0,
+  "score": [
+    0,
+    12500,
+    500,
+    0,
+    0,
+    0,
+    0
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 2,
+  "geometry": {
+    "slope_rule": "2x1",
+    "projection": {
+      "camera_yaw_deg": 45.0,
+      "camera_elevation_deg": 30.0,
+      "screen_ground_axis_deg": 26.565051,
+      "screen_vertical_axis_deg": 90.0,
+      "angle_tolerance_deg": {
+        "32": 4.0,
+        "48_plus": 2.0
+      },
+      "visual_review_required": true
+    },
+    "top_bottom_cap_pixels": 4,
+    "tile_sizes": [[32, 16], [64, 32]],
+    "footprints": ["1x1", "2x1", "1x2", "2x2"],
+    "target_canvas_sizes": [32, 48, 64],
+    "canvas_rounding_multiple": 16,
+    "tile_selection": {
+      "below_64": [32, 16],
+      "at_least_64": [64, 32]
+    },
+    "contact_band": {
+      "minimum_rows": 2,
+      "tile_height_divisor": 8
+    },
+    "ground_coverage": {
+      "source_lower_band_fraction": 0.25,
+      "minimum_ratio": 0.85,
+      "target_ratio": 0.90,
+      "maximum_ratio": 0.95,
+      "center_tolerance_pixels": {
+        "32x16": 1,
+        "64x32": 2
+      },
+      "expand_canvas_on_underfill": true
+    },
+    "grounding": {
+      "anchor_policy": "maximum_safe_downshift",
+      "require_contact_inside_tile": true,
+      "require_contact_inside_ground_mask": true,
+      "require_zero_downshift_slack": true
+    }
+  },
+  "raster": {
+    "format": "PNG",
+    "mode": "RGBA",
+    "interpolation": "nearest",
+    "allowed_alpha_values": [0, 255],
+    "max_opaque_colors": 16,
+    "transparent_color_counts_toward_palette": false,
+    "cast_shadow_default": false
+  },
+  "loop": {
+    "max_attempts": 5,
+    "keep_only_improvements": true,
+    "immutable_evaluator": true,
+    "loss_order": [
+      "projection_review_failure",
+      "hard_failure_count",
+      "ground_coverage_error_ppm",
+      "ground_center_error_pixels",
+      "grounding_downshift_slack_pixels",
+      "ground_bottom_gap_pixels",
+      "tile_overflow_pixels",
+      "alpha_violation_pixels",
+      "palette_excess_colors",
+      "isolated_pixel_penalty"
+    ]
+  },
+  "output": {
+    "root": "assets/pixel",
+    "guides": "assets/pixel/guides",
+    "runs": ".harness/runs",
+    "preserve_source": true,
+    "overwrite_existing": false,
+    "stage_before_promotion": true
+  }
+}

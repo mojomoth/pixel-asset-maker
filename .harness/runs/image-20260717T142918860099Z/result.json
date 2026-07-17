@@ -1,0 +1,20 @@
+{
+  "accepted": true,
+  "deterministic_accepted": true,
+  "visually_approved": true,
+  "score": [
+    0,
+    0,
+    75000,
+    1500,
+    0,
+    12,
+    0,
+    0,
+    0,
+    0
+  ],
+  "run_dir": ".harness/runs/image-20260717T142918860099Z",
+  "staged_dir": ".harness/runs/image-20260717T142918860099Z/candidate-output",
+  "output_dir": "assets/pixel/image-v3"
+}

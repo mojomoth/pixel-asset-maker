@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "accepted": true,
+  "attempt": 1,
+  "score": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "source": {
+    "source": "assets/raw/image.png",
+    "sha256": "51b358786efaa358fa8dd27b6744205b16ada351197c626499be47797d4219f5",
+    "width": 600,
+    "height": 600,
+    "mode": "RGB",
+    "alpha_bbox": [
+      0,
+      0,
+      600,
+      600
+    ],
+    "dominant_sample_colors": [
+      {
+        "rgb": [
+          247,
+          247,
+          249
+        ],
+        "samples": 223
+      },
+      {
+        "rgb": [
+          240,
+          240,
+          240
+        ],
+        "samples": 121
+      },
+      {
+        "rgb": [
+          236,
+          236,
+          236
+        ],
+        "samples": 118
+      },
+      {
+        "rgb": [
+          246,
+          246,
+          248
+        ],
+        "samples": 115
+      },
+      {
+        "rgb": [
+          243,
+          243,
+          243
+        ],
+        "samples": 113
+      },
+      {
+        "rgb": [
+          244,
+          244,
+          244
+        ],
+        "samples": 110
+      },
+      {
+        "rgb": [
+          237,
+          237,
+          237
+        ],
+        "samples": 101
+      },
+      {
+        "rgb": [
+          241,
+          241,
+          241
+        ],
+        "samples": 90
+      }
+    ],
+    "auto_footprint": "1x1",
+    "auto_footprint_reason": "conservative default for an isolated reference object"
+  },
+  "candidate": {
+    "path": "tmp/imagegen/flower-pot-candidate-alpha.png",
+    "sha256": "e48d929581be36c1a4b2c2d0ad7caa8e94d854eb16e5c37b8126eb28c3c9a090"
+  },
+  "footprint": "1x1",
+  "palette": [
+    [
+      123,
+      125,
+      123
+    ],
+    [
+      94,
+      96,
+      94
+    ],
+    [
+      44,
+      61,
+      36
+    ],
+    [
+      199,
+      190,
+      167
+    ],
+    [
+      162,
+      146,
+      139
+    ],
+    [
+      130,
+      140,
+      120
+    ],
+    [
+      77,
+      64,
+      62
+    ],
+    [
+      25,
+      40,
+      21
+    ],
+    [
+      101,
+      110,
+      96
+    ],
+    [
+      74,
+      92,
+      62
+    ],
+    [
+      53,
+      47,
+      43
+    ],
+    [
+      128,
+      92,
+      89
+    ],
+    [
+      104,
+      122,
+      90
+    ],
+    [
+      166,
+      161,
+      137
+    ],
+    [
+      152,
+      126,
+      122
+    ],
+    [
+      64,
+      79,
+      58
+    ]
+  ],
+  "profiles": [
+    {
+      "requested_canvas": 32,
+      "actual_canvas": 32,
+      "tile": [
+        32,
+        16
+      ],
+      "footprint": "1x1",
+      "baseline_y": 24,
+      "directory": "32",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          32,
+          32
+        ],
+        "expected_canvas": [
+          32,
+          32
+        ],
+        "opaque_color_count": 16,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "requested_canvas": 48,
+      "actual_canvas": 48,
+      "tile": [
+        32,
+        16
+      ],
+      "footprint": "1x1",
+      "baseline_y": 40,
+      "directory": "48",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          48,
+          48
+        ],
+        "expected_canvas": [
+          48,
+          48
+        ],
+        "opaque_color_count": 16,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "requested_canvas": 64,
+      "actual_canvas": 64,
+      "tile": [
+        64,
+        32
+      ],
+      "footprint": "1x1",
+      "baseline_y": 48,
+      "directory": "64",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          64,
+          64
+        ],
+        "expected_canvas": [
+          64,
+          64
+        ],
+        "opaque_color_count": 16,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "visual_review_required": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixel Generate"
+  short_description: "Generate validated isometric pixel game assets"
+  default_prompt: "Use $pixel-generate to turn a reference image into validated 16-color isometric pixel assets."

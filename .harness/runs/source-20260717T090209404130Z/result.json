@@ -1,0 +1,17 @@
+{
+  "accepted": false,
+  "deterministic_accepted": true,
+  "score": [
+    1,
+    0,
+    134375,
+    500,
+    0,
+    0,
+    0,
+    0
+  ],
+  "run_dir": ".harness/runs/source-20260717T090209404130Z",
+  "staged_dir": ".harness/runs/source-20260717T090209404130Z/candidate-output",
+  "output_dir": null
+}

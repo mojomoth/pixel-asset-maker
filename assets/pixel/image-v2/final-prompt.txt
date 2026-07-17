@@ -1,0 +1,12 @@
+Use case: stylized-concept
+Asset type: production isometric pixel-art game prop candidate
+Input images: Image 1 is the subject reference whose identity, materials, silhouette, flower colors, stone bands, and relief motif must be preserved. Image 2 is the exact projection cage and 64x32 one-tile ground guide.
+Primary request: redraw the same wide gray stone flower pot with dense green foliage, muted pink flowers, several cream flowers, layered rim and bands, and the small floral relief as a polished isometric pixel-art game sprite.
+Projection: strict orthographic camera, yaw exactly 45 degrees around the object and elevation exactly 30 degrees looking downward. Left and right side visibility must be balanced. Vertical world edges remain screen-vertical. Ground-plane edges follow the cage's exact 2-horizontal-by-1-vertical pixel staircase, equivalent to plus/minus 26.565 degrees on screen.
+Grounding: centered 1x1 footprint; the projected lower collision/base envelope should occupy about 90 percent of the referenced tile width and depth without crossing it. Keep the lowest contact centered on the tile centerline.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background for local removal.
+Style/medium: true hand-authored 16-bit-era pixel art, crisp intentional pixel clusters, no antialiasing, no smooth vector edges.
+Composition/framing: one full isolated object, generous padding, no crop. Preserve the original pot proportions rather than making it artificially squat or wide.
+Color palette: restrained gray stone, dark and mid greens, muted mauve-pink and cream; never use #ff00ff inside the subject.
+Constraints: no visible tile or cage in the final candidate; no floor plane; no cast or contact shadow; no text; no logo; no watermark; flat background with no gradient, texture, reflection, or lighting variation.
+Avoid: frontal view, side view, top-down view, perspective convergence, unequal left/right camera angle, photorealism, painterly blur, extra props, magenta fringe.

@@ -1,0 +1,26 @@
+{
+  "accepted": true,
+  "hard_failure_count": 0,
+  "wrong_size": false,
+  "actual_canvas": [
+    64,
+    64
+  ],
+  "expected_canvas": [
+    64,
+    64
+  ],
+  "opaque_color_count": 16,
+  "palette_excess_colors": 0,
+  "alpha_violation_pixels": 0,
+  "tile_overflow_pixels": 0,
+  "tile_overflow_coordinates": [],
+  "isolated_pixel_penalty": 0,
+  "score": [
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

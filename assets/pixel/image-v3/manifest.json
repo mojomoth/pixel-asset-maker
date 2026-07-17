@@ -1,0 +1,421 @@
+{
+  "schema_version": 2,
+  "accepted": true,
+  "deterministic_accepted": true,
+  "attempt": 1,
+  "score": [
+    0,
+    0,
+    75000,
+    1500,
+    0,
+    12,
+    0,
+    0,
+    0,
+    0
+  ],
+  "source": {
+    "source": "assets/raw/image.png",
+    "sha256": "51b358786efaa358fa8dd27b6744205b16ada351197c626499be47797d4219f5",
+    "width": 600,
+    "height": 600,
+    "mode": "RGB",
+    "alpha_bbox": [
+      0,
+      0,
+      600,
+      600
+    ],
+    "dominant_sample_colors": [
+      {
+        "rgb": [
+          247,
+          247,
+          249
+        ],
+        "samples": 223
+      },
+      {
+        "rgb": [
+          240,
+          240,
+          240
+        ],
+        "samples": 121
+      },
+      {
+        "rgb": [
+          236,
+          236,
+          236
+        ],
+        "samples": 118
+      },
+      {
+        "rgb": [
+          246,
+          246,
+          248
+        ],
+        "samples": 115
+      },
+      {
+        "rgb": [
+          243,
+          243,
+          243
+        ],
+        "samples": 113
+      },
+      {
+        "rgb": [
+          244,
+          244,
+          244
+        ],
+        "samples": 110
+      },
+      {
+        "rgb": [
+          237,
+          237,
+          237
+        ],
+        "samples": 101
+      },
+      {
+        "rgb": [
+          241,
+          241,
+          241
+        ],
+        "samples": 90
+      }
+    ],
+    "auto_footprint": "1x1",
+    "auto_footprint_reason": "conservative default for an isolated reference object"
+  },
+  "candidate": {
+    "path": ".harness/runs/image-20260717T142918860099Z/candidate-alpha.png",
+    "sha256": "a1f3e4b602a8dd97cff7cf7b0879b72a6a601ca42db28236f5bc3f4765a7d648"
+  },
+  "footprint": "1x1",
+  "projection": {
+    "camera_yaw_deg": 45.0,
+    "camera_elevation_deg": 30.0,
+    "screen_ground_axis_deg": 26.565051,
+    "screen_vertical_axis_deg": 90.0,
+    "angle_tolerance_deg": {
+      "32": 4.0,
+      "48_plus": 2.0
+    },
+    "visual_review_required": true
+  },
+  "palette": [
+    [
+      112,
+      108,
+      108
+    ],
+    [
+      146,
+      132,
+      130
+    ],
+    [
+      119,
+      114,
+      114
+    ],
+    [
+      93,
+      89,
+      86
+    ],
+    [
+      43,
+      48,
+      31
+    ],
+    [
+      27,
+      40,
+      14
+    ],
+    [
+      136,
+      117,
+      116
+    ],
+    [
+      184,
+      172,
+      146
+    ],
+    [
+      71,
+      50,
+      52
+    ],
+    [
+      17,
+      23,
+      9
+    ],
+    [
+      96,
+      109,
+      68
+    ],
+    [
+      71,
+      86,
+      47
+    ],
+    [
+      60,
+      68,
+      45
+    ],
+    [
+      150,
+      144,
+      125
+    ],
+    [
+      119,
+      91,
+      94
+    ],
+    [
+      124,
+      126,
+      109
+    ]
+  ],
+  "profiles": [
+    {
+      "requested_canvas": 32,
+      "actual_canvas": 64,
+      "tile": [
+        32,
+        16
+      ],
+      "footprint": "1x1",
+      "baseline_y": 56,
+      "anchor_shift_y": 4,
+      "sprite_bottom_y": 60,
+      "guide_bottom_y": 63,
+      "ground_bottom_gap_pixels": 3,
+      "angle_tolerance_deg": 4.0,
+      "directory": "32-to-64",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          64,
+          64
+        ],
+        "expected_canvas": [
+          64,
+          64
+        ],
+        "opaque_color_count": 16,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "ground_coverage": {
+          "width_ratio": 0.90625,
+          "depth_ratio": 0.875,
+          "minimum_ratio": 0.85,
+          "target_ratio": 0.9,
+          "maximum_ratio": 0.95,
+          "error_ppm": 31250
+        },
+        "ground_center": {
+          "error_pixels": 0.5,
+          "tolerance_pixels": 1
+        },
+        "grounding": {
+          "anchor_policy": "maximum_safe_downshift",
+          "downshift_slack_pixels": 0,
+          "sprite_bottom_y": 60,
+          "guide_bottom_y": 63,
+          "bottom_gap_pixels": 3
+        },
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "contact_ground_miss_pixels": 0,
+        "contact_ground_miss_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          31250,
+          500,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "requested_canvas": 48,
+      "actual_canvas": 64,
+      "tile": [
+        32,
+        16
+      ],
+      "footprint": "1x1",
+      "baseline_y": 56,
+      "anchor_shift_y": 4,
+      "sprite_bottom_y": 60,
+      "guide_bottom_y": 63,
+      "ground_bottom_gap_pixels": 3,
+      "angle_tolerance_deg": 2.0,
+      "directory": "48-to-64",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          64,
+          64
+        ],
+        "expected_canvas": [
+          64,
+          64
+        ],
+        "opaque_color_count": 16,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "ground_coverage": {
+          "width_ratio": 0.90625,
+          "depth_ratio": 0.875,
+          "minimum_ratio": 0.85,
+          "target_ratio": 0.9,
+          "maximum_ratio": 0.95,
+          "error_ppm": 31250
+        },
+        "ground_center": {
+          "error_pixels": 0.5,
+          "tolerance_pixels": 1
+        },
+        "grounding": {
+          "anchor_policy": "maximum_safe_downshift",
+          "downshift_slack_pixels": 0,
+          "sprite_bottom_y": 60,
+          "guide_bottom_y": 63,
+          "bottom_gap_pixels": 3
+        },
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "contact_ground_miss_pixels": 0,
+        "contact_ground_miss_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          31250,
+          500,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "requested_canvas": 64,
+      "actual_canvas": 112,
+      "tile": [
+        64,
+        32
+      ],
+      "footprint": "1x1",
+      "baseline_y": 96,
+      "anchor_shift_y": 9,
+      "sprite_bottom_y": 105,
+      "guide_bottom_y": 111,
+      "ground_bottom_gap_pixels": 6,
+      "angle_tolerance_deg": 2.0,
+      "directory": "64-to-112",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          112,
+          112
+        ],
+        "expected_canvas": [
+          112,
+          112
+        ],
+        "opaque_color_count": 16,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "ground_coverage": {
+          "width_ratio": 0.90625,
+          "depth_ratio": 0.90625,
+          "minimum_ratio": 0.85,
+          "target_ratio": 0.9,
+          "maximum_ratio": 0.95,
+          "error_ppm": 12500
+        },
+        "ground_center": {
+          "error_pixels": 0.5,
+          "tolerance_pixels": 2
+        },
+        "grounding": {
+          "anchor_policy": "maximum_safe_downshift",
+          "downshift_slack_pixels": 0,
+          "sprite_bottom_y": 105,
+          "guide_bottom_y": 111,
+          "bottom_gap_pixels": 6
+        },
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "contact_ground_miss_pixels": 0,
+        "contact_ground_miss_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          12500,
+          500,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "visual_review_required": false,
+  "asset_slug": "image",
+  "output_root": "assets/pixel",
+  "visual_review": {
+    "status": "accepted",
+    "checked_at": "2026-07-17T14:30:04.825408+00:00",
+    "observed_yaw_deg": 45.0,
+    "observed_elevation_deg": 30.0,
+    "yaw_error_deg": 0.0,
+    "elevation_error_deg": 0.0,
+    "tolerance_deg": 2.0,
+    "criteria": [
+      "source subject remains recognizable",
+      "silhouette and material remain recognizable",
+      "principal color relationships remain recognizable",
+      "left and right ground axes match a 45-degree camera yaw",
+      "top visibility matches a 30-degree camera elevation",
+      "projection cage and ground footprint align"
+    ],
+    "final_prompt": "final-prompt.txt"
+  }
+}

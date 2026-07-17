@@ -1,0 +1,10 @@
+Use case: stylized-concept
+Asset type: isometric pixel-art game prop source candidate
+Input images: Image 1 is the subject reference to preserve; Image 2 is the exact 64x32 isometric 2:1 tile footprint guide.
+Primary request: redraw the same wide gray stone flower pot with dense green foliage, muted pink flowers, a few cream flowers, layered stone rim and bands, and the small floral relief as a polished isometric pixel-art game sprite.
+Scene/backdrop: perfectly flat solid #ff00ff chroma-key background for local background removal.
+Style/medium: true hand-authored 16-bit-era pixel art, crisp deliberate pixel clusters, 2-horizontal-by-1-vertical isometric staircase geometry, no antialiasing, no smooth vector edges.
+Composition/framing: single centered object, three-quarter isometric view, full object visible with generous even padding; make the pot's bottom contact narrow enough to sit inside the widest centerline of the referenced 1x1 tile.
+Color palette: restrained gray stone, dark and mid greens, muted mauve-pink and cream flowers; do not use #ff00ff inside the subject.
+Constraints: preserve the reference silhouette, stone material, horizontal rim/bands, flower density, color relationships, and relief motif; one isolated object only; flat background must be perfectly uniform with no shadows, gradients, texture, floor plane, reflection, or lighting variation; no cast shadow; no contact shadow; no text; no logo; no watermark.
+Avoid: photorealism, painterly blur, subpixel details, extra props, a visible floor tile, magenta fringe.

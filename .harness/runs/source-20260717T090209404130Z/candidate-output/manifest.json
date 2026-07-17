@@ -1,0 +1,236 @@
+{
+  "schema_version": 2,
+  "accepted": false,
+  "deterministic_accepted": true,
+  "attempt": 1,
+  "score": [
+    1,
+    0,
+    134375,
+    500,
+    0,
+    0,
+    0,
+    0
+  ],
+  "source": {
+    "source": "/var/folders/fp/vcw3yg_53l3brz5p38gz72n40000gn/T/tmpx4twb_gl/source.png",
+    "sha256": "fa9e8ef9925b9200d6aee49a2fd190b4245ba1cec27ea4e6fce52bd359fbfbac",
+    "width": 64,
+    "height": 64,
+    "mode": "RGB",
+    "alpha_bbox": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "dominant_sample_colors": [
+      {
+        "rgb": [
+          240,
+          240,
+          240
+        ],
+        "samples": 4096
+      }
+    ],
+    "auto_footprint": "1x1",
+    "auto_footprint_reason": "conservative default for an isolated reference object"
+  },
+  "candidate": {
+    "path": "/var/folders/fp/vcw3yg_53l3brz5p38gz72n40000gn/T/tmpx4twb_gl/candidate.png",
+    "sha256": "1104b5ee8232b77403eb4304ef41d7a5c2622ff21eb112619ca94883158c87ee"
+  },
+  "footprint": "1x1",
+  "projection": {
+    "camera_yaw_deg": 45.0,
+    "camera_elevation_deg": 30.0,
+    "screen_ground_axis_deg": 26.565051,
+    "screen_vertical_axis_deg": 90.0,
+    "angle_tolerance_deg": {
+      "32": 4.0,
+      "48_plus": 2.0
+    },
+    "visual_review_required": true
+  },
+  "palette": [
+    [
+      70,
+      120,
+      55
+    ],
+    [
+      100,
+      100,
+      105
+    ]
+  ],
+  "profiles": [
+    {
+      "requested_canvas": 32,
+      "actual_canvas": 96,
+      "tile": [
+        32,
+        16
+      ],
+      "footprint": "1x1",
+      "baseline_y": 88,
+      "angle_tolerance_deg": 4.0,
+      "directory": "32-to-96",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          96,
+          96
+        ],
+        "expected_canvas": [
+          96,
+          96
+        ],
+        "opaque_color_count": 2,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "ground_coverage": {
+          "width_ratio": 0.875,
+          "depth_ratio": 0.875,
+          "minimum_ratio": 0.85,
+          "target_ratio": 0.9,
+          "maximum_ratio": 0.95,
+          "error_ppm": 50000
+        },
+        "ground_center": {
+          "error_pixels": 0.0,
+          "tolerance_pixels": 1
+        },
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "contact_ground_miss_pixels": 0,
+        "contact_ground_miss_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          50000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "requested_canvas": 48,
+      "actual_canvas": 96,
+      "tile": [
+        32,
+        16
+      ],
+      "footprint": "1x1",
+      "baseline_y": 88,
+      "angle_tolerance_deg": 2.0,
+      "directory": "48-to-96",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          96,
+          96
+        ],
+        "expected_canvas": [
+          96,
+          96
+        ],
+        "opaque_color_count": 2,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "ground_coverage": {
+          "width_ratio": 0.875,
+          "depth_ratio": 0.875,
+          "minimum_ratio": 0.85,
+          "target_ratio": 0.9,
+          "maximum_ratio": 0.95,
+          "error_ppm": 50000
+        },
+        "ground_center": {
+          "error_pixels": 0.0,
+          "tolerance_pixels": 1
+        },
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "contact_ground_miss_pixels": 0,
+        "contact_ground_miss_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          50000,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "requested_canvas": 64,
+      "actual_canvas": 192,
+      "tile": [
+        64,
+        32
+      ],
+      "footprint": "1x1",
+      "baseline_y": 176,
+      "angle_tolerance_deg": 2.0,
+      "directory": "64-to-192",
+      "validation": {
+        "accepted": true,
+        "hard_failure_count": 0,
+        "wrong_size": false,
+        "actual_canvas": [
+          192,
+          192
+        ],
+        "expected_canvas": [
+          192,
+          192
+        ],
+        "opaque_color_count": 2,
+        "palette_excess_colors": 0,
+        "alpha_violation_pixels": 0,
+        "ground_coverage": {
+          "width_ratio": 0.890625,
+          "depth_ratio": 0.875,
+          "minimum_ratio": 0.85,
+          "target_ratio": 0.9,
+          "maximum_ratio": 0.95,
+          "error_ppm": 34375
+        },
+        "ground_center": {
+          "error_pixels": 0.5,
+          "tolerance_pixels": 2
+        },
+        "tile_overflow_pixels": 0,
+        "tile_overflow_coordinates": [],
+        "contact_ground_miss_pixels": 0,
+        "contact_ground_miss_coordinates": [],
+        "isolated_pixel_penalty": 0,
+        "score": [
+          0,
+          34375,
+          500,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "visual_review_required": true,
+  "asset_slug": "source",
+  "output_root": "/var/folders/fp/vcw3yg_53l3brz5p38gz72n40000gn/T/tmpx4twb_gl/output"
+}

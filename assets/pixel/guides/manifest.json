@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "slope_rule": "2x1",
+  "top_bottom_cap_pixels": 4,
+  "projection": {
+    "camera_yaw_deg": 45.0,
+    "camera_elevation_deg": 30.0,
+    "screen_ground_axis_deg": 26.565051,
+    "screen_vertical_axis_deg": 90.0,
+    "angle_tolerance_deg": {
+      "32": 4.0,
+      "48_plus": 2.0
+    },
+    "visual_review_required": true
+  },
+  "files": [
+    "assets/pixel/guides/iso-32x16-1x1-cage.png",
+    "assets/pixel/guides/iso-32x16-1x1.png",
+    "assets/pixel/guides/iso-32x16-1x2-cage.png",
+    "assets/pixel/guides/iso-32x16-1x2.png",
+    "assets/pixel/guides/iso-32x16-2x1-cage.png",
+    "assets/pixel/guides/iso-32x16-2x1.png",
+    "assets/pixel/guides/iso-32x16-2x2-cage.png",
+    "assets/pixel/guides/iso-32x16-2x2.png",
+    "assets/pixel/guides/iso-32x16-base.png",
+    "assets/pixel/guides/iso-64x32-1x1-cage.png",
+    "assets/pixel/guides/iso-64x32-1x1.png",
+    "assets/pixel/guides/iso-64x32-1x2-cage.png",
+    "assets/pixel/guides/iso-64x32-1x2.png",
+    "assets/pixel/guides/iso-64x32-2x1-cage.png",
+    "assets/pixel/guides/iso-64x32-2x1.png",
+    "assets/pixel/guides/iso-64x32-2x2-cage.png",
+    "assets/pixel/guides/iso-64x32-2x2.png",
+    "assets/pixel/guides/iso-64x32-base.png"
+  ]
+}
